@@ -1,0 +1,73 @@
+2026-Apr-21-17:-05:-46:Test1
+2026-Apr-21-17-07-02:Test1
+2026-Apr-21-17:-07:-23:Test1
+2026-Apr-28-15:-00:-17:Test1
+2026-Apr-28-15:-01:-14:Test1
+2026-Apr-28-15:-02:-55:Test1
+2026-Apr-28-15:-06:-12:Test1
+2026-Apr-28-15:-06:-45:Test1
+2026-Apr-28-15:-07:-27:Test1
+2026-Apr-28-15:-08:-52:Test1
+2026-Apr-28-15:-17:-21:Test1
+2026-Apr-28-15:-22:-10:Test1
+2026-Apr-28-15:-23:-33:Test1
+2026-Apr-28-15:-24:-18:Test1
+2026-Apr-28-15:-27:-16:Test1
+2026-Apr-28-15:-28:-11:Test1
+2026-Apr-28-15:-28:-44:Test1
+2026-Apr-28-15:-29:-12:Test1
+2026-Apr-28-15:-29:-41:Test1
+2026-Apr-28-15:-29:-54:Test1
+2026-Apr-28-15:-30:-59:Test1
+2026-Apr-28-15:-32:-16:Test1
+2026-Apr-28-15:-32:-44:Test1
+2026-Apr-28-15:-34:-04:Test1
+2026-Apr-28-15:-36:-13:Test1
+2026-Apr-28-15:-39:-45:Test1
+2026-Apr-28-15:-40:-19:Test1
+2026-Apr-28-15:-42:-04:Test1
+2026-Apr-30-13:-16:-13:Test1
+2026-Apr-30-13:-21:-45:Test1
+2026-Apr-30-13:-33:-12:Test1
+2026-Apr-30-13:-33:-47:Test1
+2026-Apr-30-13:-34:-04:Test1
+2026-Apr-30-13:-35:-13:Test1
+2026-Apr-30-13:-35:-37:Test1
+2026-Apr-30-13:-35:-52:Test1
+2026-Apr-30-13:-36:-43:Test1
+2026-Apr-30-13:-36:-57:Test1
+2026-Apr-30-13:-39:-08:Test1
+2026-Apr-30-13:-45:-46:Test1
+2026-Apr-30-14:-36:-14:Test1
+2026-Apr-30-14:-36:-23:Test1
+2026-Apr-30-14:-57:-21:Test1
+2026-Apr-30-14:-58:-44:Test1
+2026-Apr-30-15:-05:-46:Test1
+2026-Apr-30-15:-14:-23:Test1
+2026-Apr-30-15:-14:-26:Data saved to a csv file
+2026-Apr-30-15:-21:-00:Test1
+2026-Apr-30-15:-21:-02:Data saved to a csv file
+2026-Apr-30-15:-21:-02:Data loaded to database
+2026-Apr-30-15:-28:-10:Test1
+2026-Apr-30-15:-28:-13:Data saved to a csv file
+2026-Apr-30-15:-28:-13:Data loaded to database
+2026-Apr-30-15:-28:-13:SQL queries executed successfully
+2026-Apr-30-15:-30:-56:Test1
+2026-Apr-30-15:-30:-57:Data saved to a csv file
+2026-Apr-30-15:-30:-57:Data loaded to database
+2026-Apr-30-15:-30:-57:SQL queries executed successfully
+2026-Apr-30-15:-32:-21:Test1
+2026-Apr-30-15:-32:-22:Data saved to a csv file
+2026-Apr-30-15:-32:-22:Data loaded to database
+2026-Apr-30-15:-32:-22:SQL queries executed successfully
+2026-Apr-30-15:-38:-36:Preliminaries complete. Initiating ETL process
+2026-Apr-30-15:-38:-47:Data extraction complete. Initiating Transformation process
+2026-Apr-30-15:-38:-47:Data transformation complete. Initiating loading process
+2026-Apr-30-15:-38:-47:Data saved to a csv file
+2026-Apr-30-15:-38:-47:Data loaded to Database as table. Running the query
+2026-Apr-30-15:-38:-48:SQL queries executed successfully
+2026-Apr-30-15:-38:-48:Process Complete
+2026-Apr-30-16:-06:-16:Preliminaries complete. Initiating ETL process
+2026-Apr-30-16:-06:-18:Data extraction complete. Initiating Transformation process
+2026-Apr-30-16:-06:-41:Preliminaries complete. Initiating ETL process
+2026-Apr-30-16:-06:-42:Data extraction complete. Initiating Transformation process
